@@ -1,0 +1,14 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1758986449
+area_2d.gd::GDScript::5148071489455959647::1758985435::0::1::::<>Area2D<><>0<>0<><>::
+area_2d.tscn::PackedScene::365232349507587863::1758985335::0::1::::<><><>0<>0<><>::uid://cfl08q810a7nv::::res://area_2d.gd<>uid://cxpmomkljxcpm::::res://spritesheet-characters-default.png
+download.jpg::CompressedTexture2D::7828050343376733555::1758982550::1758982550::1::::<><><>0<>0<>19fcce278906e8108abfff840e6046c7<>res://.godot/imported/download.jpg-50b81f58c54b10518d62dc3618ffefd0.ctex::
+icon.svg::CompressedTexture2D::1790880795757653::1758876092::1758876109::1::::<><><>0<>0<>1d558fff71561543e2cf7e0d300c3350<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+images.jpg::CompressedTexture2D::6130054705925165161::1758983105::1758983106::1::::<><><>0<>0<>b0df8b7c6fbbbd077b119fa3129d8712<>res://.godot/imported/images.jpg-828aec76970545e387c8e5ec74aa0b53.ctex::
+node.tscn::PackedScene::2916043408330388512::1758964701::0::1::::<><><>0<>0<><>::uid://dn1ylersxfdg7::::res://Preview.png
+node_2d.tscn::PackedScene::2067450008304524526::1758973177::0::1::::<><><>0<>0<><>::
+player.gd::GDScript::7589404484979012582::1758973067::0::1::::<>CharacterBody2D<><>0<>0<><>::
+spritesheet-characters-default.png::CompressedTexture2D::6418904688640679098::1758967735::1758967737::1::::<><><>0<>0<>a16229f10e043af2efc8096238f4a94e<>res://.godot/imported/spritesheet-characters-default.png-5884303ab904c7c8e7b1161053a4b564.ctex::
+spritesheet-tiles-default.png::CompressedTexture2D::2542530048641523214::1758968056::1758973179::1::::<><><>0<>0<>9765e792218eebeb4b40c3d6ccd9396e<>res://.godot/imported/spritesheet-tiles-default.png-daca2411b00a539211226b5c36d0e499.ctex::
+tile_map_layer.gd::GDScript::6157545286782025006::1758985972::0::1::::<>Node2D<><>0<>0<><>::
+tile_map_layer.tscn::PackedScene::892172144555188945::1758986330::0::1::::<><><>0<>0<><>::uid://cty04vfnvg5gk::::res://tile_map_layer.gd<>uid://ctlpdt3okvpe4::::res://images.jpg<>uid://dgemna2cprj7k::::res://player.gd<>uid://cxpmomkljxcpm::::res://spritesheet-characters-default.png<>uid://bchvdl12lxbys::::res://spritesheet-tiles-default.png<>uid://fg6k85kg5qyx::::res://area_2d.tscn
